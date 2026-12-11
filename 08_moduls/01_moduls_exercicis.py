@@ -1,0 +1,1 @@
+python 08_moduls/01_moduls_exercicis.py
